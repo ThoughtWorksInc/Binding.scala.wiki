@@ -91,7 +91,7 @@ Binding.scala 概念精简、功能强大。以下是 Binding.scala 和 Widok、
 
 Widok 或 ReactJS 本身只是 View 层框架，必须要第三方库的帮助才能完成前端开发的常用用例。但 Binding.scala 虽然概念极简，但却可以覆盖前端开发的绝大部分需求。
 
-我将在本文中用寥寥几句话讲解 Binding.scala 的全部 API。然后把主要篇幅用来介绍隐藏在 Binding.scala 极简概念背后的独到设计之谜。
+这个系列的博客会一共分为七篇，其中，我将用两篇博客讲解 Binding.scala 的全部 API。剩下五篇用来介绍隐藏在 Binding.scala 极简概念背后的独到设计之谜。
 
 ## 基本用法
 
@@ -141,10 +141,10 @@ Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学
 上述代码用到了 Binding.scala 的几个API：
 
 * `@dom` 把方法标记成绑定表达式，在这个方法内可以编写 HTML 模板、可以使用 `.each` 监听其他 HTML 模板或变量。
-* `Binding` 是绑定表达式。上面代码的 `spinner(i)`、`render` 和 `i` 都属于 `Binding` 。
+* `Binding` 是绑定表达式。上面代码的 `spinner(i)`、`render` 和 `i` 都是 `Binding` 。
   * `Binding.each` 用来监听绑定表达式。
 
-    `xxx.each`应读作“each time xxx changes”。比如 `@dom def j = i.each + 5` 表示每当 `i` 改变时，`j`也改变，`j`的值是 `i` 的值加5。
+    `xxx.each`的含义是“each time xxx changes”。比如 `@dom def j = i.each + 5` 表示每当 `i` 改变时，`j`也改变，`j`的值是 `i` 的值加5。
 
     注意：`each`表示绑定表达式之间的依赖关系，所以只能写在绑定表达式的内部。`each`不是普通的函数！
 * `Var` 是可以被监听的变量，`Var`继承了`Binding`。上面代码中的 `i` 就是个 `Var`。
@@ -175,3 +175,19 @@ Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学
 ```
 
 这样一来整个程序就写完了。
+
+到目前为止，你已经学完了 Binding.scala 的大部分 API 。下一篇博客我将介绍 Binding.scala 如何使用容器和循环。
+
+## 相关链接
+
+* [Binding.scala 项目主页](https://github.com/ThoughtWorksInc/Binding.scala)
+* [Binding.scala • TodoMVC 项目主页](https://github.com/ThoughtWorksInc/todo)
+* [Binding.scala • TodoMVC  DEMO](https://thoughtworksinc.github.io/todo)
+* [Binding.scala • TodoMVC 以外的其他 DEMO](https://thoughtworksinc.github.io/Binding.scala/)
+* [JavaScript 到 Scala.js 移植指南](https://www.scala-js.org/doc/sjs-for-js/es6-to-scala-part1.html)
+* [Scala.js 项目主页](http://www.scala-js.org/)
+* [Scala API 参考文档](www.scala-lang.org/api/current/index.html)
+* [Scala.js API 参考文档](http://www.scala-js.org/api/scalajs-library/0.6.9/index.html)
+* [Scala.js DOM API 参考文档](http://www.scala-js.org/api/scalajs-dom/0.8/index.html)
+* [Binding.scala API参考文档](https://oss.sonatype.org/service/local/repositories/releases/archive/com/thoughtworks/binding/unidoc_2.11/4.0.1/unidoc_2.11-4.0.1-javadoc.jar/!/com/thoughtworks/binding/package.html)
+* [Binding.scala 的 Gitter 聊天室](https://gitter.im/ThoughtWorksInc/Binding.scala)
