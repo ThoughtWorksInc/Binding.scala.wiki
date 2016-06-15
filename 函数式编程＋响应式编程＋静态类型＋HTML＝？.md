@@ -1,0 +1,1 @@
+两个多月前，我在 Scala.js 的论坛[发布了 Binding.scala](https://groups.google.com/d/msg/scala-js/9eBxfpQLm0A/yxjr_NKJCAAJ)。
