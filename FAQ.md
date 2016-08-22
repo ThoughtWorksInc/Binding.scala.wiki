@@ -4,5 +4,5 @@ The code that causes this error is outside of the scope of the `@dom` macro. Thi
  * Factoring the code into its own `@dom` annotated function.
  * Wrapping the code in a `Binding { }` block, for example `someCollection.map(item => Binding { <div>item.bind</div> } )`.
 
-### How do I create an empty Binding?
+### How do I create a Binding of HTML node with empty HTML content?
 Wrap an HTML comment: `Binding { <!-- Render nothing because ... --> }`.
