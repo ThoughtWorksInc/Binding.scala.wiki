@@ -24,7 +24,7 @@ For example
 ``` scala
 @dom
 def render(data: Binding[Int]) = {
-  val dataValue = $"class-name-for-div-{data.bind}"
+  val dataValue = s"class-name-for-div-${data.bind}"
 
   // <div> and <input> will be recreated once dataValue changes
   <div class={dataValue}>
@@ -38,7 +38,7 @@ def render(data: Binding[Int]) = {
 def render(data: Binding[Int]) = {
   // <div> and <input> will not be recreated when dataValue changes,
   // only class attribute will be changed.
-  <div class={$"class-name-for-div-{data.bind}"}>
+  <div class={s"class-name-for-div-${data.bind}"}>
     <input type="text"/>
   </div>
 }
@@ -48,7 +48,7 @@ def render(data: Binding[Int]) = {
 ``` scala
 @dom
 def render(data: Binding[Int]) = {
-  @dom val dataValue = $"class-name-for-div-{data.bind}"
+  @dom val dataValue = s"class-name-for-div-${data.bind}"
 
   // <div> and <input> will not be recreated when dataValue changes,
   // only class attribute will be changed.
