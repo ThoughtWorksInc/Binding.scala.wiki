@@ -20,12 +20,12 @@ Wrap an HTML comment: `Binding { <!-- Render nothing because ... --> }`.
 
 Maybe you defined the `<input ...>` and `.bind` in the same `@dom` method and the `<input ...>` is after `.bind`. Try to refactor the `.bind` and `<input ...>` into separate `@dom` methods or let the `.bind` expression nested in another DOM.
 
-For example
+For example:
 ``` scala
 @dom def render(data: Binding[Int]) = {
   val className: String = s"class-name-for-div-${data.bind}"
 
-  // <div> and <input> will be recreated once dataValue changes
+  // <div> and <input> will be recreated once data changes.
   <div class={className}>
     <input type="text"/>
   </div>
@@ -34,14 +34,38 @@ For example
 
 ``` scala
 @dom def render(data: Binding[Int]) = {
-  // <div> and <input> will not be recreated when dataValue changes,
-  // only class attribute will be changed.
+  val myInput = <input type="text"/>
+ 
+  val className: String = s"class-name-for-div-${data.bind}"
+
+  // <div> will be recreated once data changes.
+  // <input> will not be recreated.
+  <div class={className}>
+    {myInput}
+  </div>
+}
+```
+
+``` scala
+@dom def render(data: Binding[Int]) = {
+  // <div> and <input> will not be recreated when data changes.
+  // Only the class attribute will be changed.
   <div class={s"class-name-for-div-${data.bind}"}>
     <input type="text"/>
   </div>
 }
 ```
 
+
+``` scala
+@dom def render(data: Binding[Int]) = {
+  // <div> and <input> will not be recreated when data changes.
+  // Only the class attribute will be changed.
+  <div class={s"class-name-for-div-${data.bind}"}>
+    <input type="text"/>
+  </div>
+}
+```
 
 ``` scala
 @dom def render(data: Binding[Int]) = {
