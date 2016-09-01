@@ -16,6 +16,6 @@ The code that causes this error is that your `bind` expression must not be outsi
 ### How do I create a Binding of HTML node with empty HTML content?
 Wrap an HTML comment: `Binding { <!-- Render nothing because ... --> }`.
 
-### My input html forms empty when a `Var` changes
+### My input html forms misses focus/empties when a `Var` changes
 
 Maybe you defined the `<input ...>` and `Var.bind` in the same `@dom` method. Try to refactor the `Var.bind` and `<input ...>` into separate `@dom` methods.
