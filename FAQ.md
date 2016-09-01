@@ -56,17 +56,6 @@ For example:
 }
 ```
 
-
-``` scala
-@dom def render(data: Binding[Int]) = {
-  // <div> and <input> will not be recreated when data changes.
-  // Only the class attribute will be changed.
-  <div class={s"class-name-for-div-${data.bind}"}>
-    <input type="text"/>
-  </div>
-}
-```
-
 ``` scala
 @dom def render(data: Binding[Int]) = {
   @dom val className: Binding[String] = s"class-name-for-div-${data.bind}"
