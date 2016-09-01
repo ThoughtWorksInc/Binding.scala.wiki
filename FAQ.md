@@ -48,8 +48,8 @@ For example
   @dom val className: Binding[String] = s"class-name-for-div-${data.bind}"
 
   // <div> and <input> will not be recreated when dataValue changes,
-  // only class attribute will be changed.
-  <div the class={className.bind}>
+  // only the class attribute will be changed.
+  <div class={className.bind}>
     <input type="text"/>
   </div>
 }
