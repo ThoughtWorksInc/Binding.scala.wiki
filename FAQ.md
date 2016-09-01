@@ -18,4 +18,43 @@ Wrap an HTML comment: `Binding { <!-- Render nothing because ... --> }`.
 
 ### My input html forms misses focus/empties when a `Var` changes
 
-Maybe you defined the `<input ...>` and `Var.bind` in the same `@dom` method. Try to refactor the `Var.bind` and `<input ...>` into separate `@dom` methods.
+Maybe you defined the `<input ...>` and `.bind` in the same `@dom` method and the `<input ...>` is after `.bind`. Try to refactor the `.bind` and `<input ...>` into separate `@dom` methods or let the `.bind` expression nested in another DOM.
+
+For example
+``` scala
+@dom
+def render(data: Binding[Int]) = {
+  val dataValue = $"class-name-for-div-{data.bind}"
+
+  // <div> and <input> will be recreated once dataValue changes
+  <div class={dataValue}>
+    <input type="text"/>
+  </div>
+}
+```
+
+``` scala
+@dom
+def render(data: Binding[Int]) = {
+  // <div> and <input> will not be recreated when dataValue changes,
+  // only class attribute will be changed.
+  <div class={$"class-name-for-div-{data.bind}"}>
+    <input type="text"/>
+  </div>
+}
+```
+
+
+``` scala
+@dom
+def render(data: Binding[Int]) = {
+  @dom val dataValue = $"class-name-for-div-{data.bind}"
+
+  // <div> and <input> will not be recreated when dataValue changes,
+  // only class attribute will be changed.
+  <div class={dataValue.bind}>
+    <input type="text"/>
+  </div>
+}
+```
+
