@@ -22,8 +22,7 @@ Maybe you defined the `<input ...>` and `.bind` in the same `@dom` method and th
 
 For example
 ``` scala
-@dom
-def render(data: Binding[Int]) = {
+@dom def render(data: Binding[Int]) = {
   val className: String = s"class-name-for-div-${data.bind}"
 
   // <div> and <input> will be recreated once dataValue changes
@@ -34,8 +33,7 @@ def render(data: Binding[Int]) = {
 ```
 
 ``` scala
-@dom
-def render(data: Binding[Int]) = {
+@dom def render(data: Binding[Int]) = {
   // <div> and <input> will not be recreated when dataValue changes,
   // only class attribute will be changed.
   <div class={s"class-name-for-div-${data.bind}"}>
@@ -46,8 +44,7 @@ def render(data: Binding[Int]) = {
 
 
 ``` scala
-@dom
-def render(data: Binding[Int]) = {
+@dom def render(data: Binding[Int]) = {
   @dom val className: Binding[String] = s"class-name-for-div-${data.bind}"
 
   // <div> and <input> will not be recreated when dataValue changes,
