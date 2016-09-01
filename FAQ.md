@@ -49,7 +49,7 @@ For example
 
   // <div> and <input> will not be recreated when dataValue changes,
   // only class attribute will be changed.
-  <div class={className.bind}>
+  <div the class={className.bind}>
     <input type="text"/>
   </div>
 }
