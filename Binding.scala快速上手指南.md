@@ -107,10 +107,10 @@ Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学
   val logs = Vars("Input code:")
   val input = <input type="text"/>
   val submitHandler = { event: Event =>
+    event.preventDefault()
     logs.get += input.value
     logs.get += js.eval(input.value).toString
     input.value = ""
-    event.preventDefault()
   }
   <form onsubmit={ submitHandler }>
     { for { log <- logs } yield <div>{ log }</div> }
