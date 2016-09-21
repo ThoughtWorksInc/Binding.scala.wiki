@@ -120,7 +120,7 @@ Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学
 ```
 
 以上代码实现了一个代码控制台，你可以在输入框中输入代码，按下回车键，就能看到代码执行结果。
-你可以在[Binding.scala的DEMO网站](https://thoughtworksinc.github.io/Binding.scala/#7)实际运行一下试试。
+你可以在[ScalaFiddle](https://scalafiddle.io/sf/07uEhnW/0)实际运行一下试试。
 
 ![](logs.png)
 
