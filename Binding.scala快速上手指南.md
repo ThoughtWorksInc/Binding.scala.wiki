@@ -124,7 +124,7 @@ Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学
 
 ![](logs.png)
 
-`Vars.get` 类似 `Var.get`，用来容器的当前值，返回值是个 `scala.collection.mutable.Buffer`。
+`Vars.get` 类似 `Var.get`，用来获取容器的当前值，返回值是个 `scala.collection.mutable.Buffer`。
 所以你还可以对 `Var.get` 取得的当前值调用 `Buffer` 的 `+=` 等各种方法，直接进行修改容器的当前值。
 当你修改这个 `Buffer` 时，会触发 Binding.scala 自动执行对应操作，把修改集映射到 `for` / `yield` 生成的页面上。
 
