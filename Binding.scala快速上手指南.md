@@ -38,7 +38,7 @@ def render = {
 }
 ```
 
-你可以在[Binding.scala的DEMO网站](https://thoughtworksinc.github.io/Binding.scala/#0)实际运行一下试试。
+你可以在[ScalaFiddle](https://scalafiddle.io/sf/BbK9oJw/1)实际运行一下试试。
 
 Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学只要参考
 [From ES6 to Scala](https://www.scala-js.org/doc/sjs-for-js/es6-to-scala-part1.html) 就可以迁移到 Scala.js 了。
