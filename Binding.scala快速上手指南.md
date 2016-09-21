@@ -98,7 +98,7 @@ Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学
 }
 ```
 
-以上代码通过 `for` / `yield` 语句渲染了两行文字，你可以在[Binding.scala的DEMO网站](https://thoughtworksinc.github.io/Binding.scala/#6)实际运行一下试试
+以上代码通过 `for` / `yield` 语句渲染了两行文字，你可以在[ScalaFiddle](https://scalafiddle.io/sf/Uf194o7/0)实际运行一下试试
 
 `Vars` 是可以被监听的容器。所以，每当 `Vars` 的内容修改时，渲染出的网页也会自动修改：
 
