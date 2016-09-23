@@ -68,3 +68,13 @@ For example:
 }
 ```
 
+### I am getting Stack Overflow when compiling.
+
+For complex web views, stack size is not enough. You need to increase it for the compiler. For sbt you can do it adding a `.sbtopts` in the root of your project with the line:
+
+```
+-J-Xss5m
+```
+
+
+
