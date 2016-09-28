@@ -38,7 +38,7 @@ def render = {
 }
 ```
 
-你可以在[Binding.scala的DEMO网站](https://thoughtworksinc.github.io/Binding.scala/#0)实际运行一下试试。
+你可以在[ScalaFiddle](https://scalafiddle.io/sf/BbK9oJw/2)实际运行一下试试。
 
 Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学只要参考
 [From ES6 to Scala](https://www.scala-js.org/doc/sjs-for-js/es6-to-scala-part1.html) 就可以迁移到 Scala.js 了。
@@ -98,19 +98,19 @@ Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学
 }
 ```
 
-以上代码通过 `for` / `yield` 语句渲染了两行文字，你可以在[Binding.scala的DEMO网站](https://thoughtworksinc.github.io/Binding.scala/#6)实际运行一下试试
+以上代码通过 `for` / `yield` 语句渲染了两行文字，你可以在[ScalaFiddle](https://scalafiddle.io/sf/Uf194o7/2)实际运行一下试试
 
-`Vars` 是可以被监听的容器。所以，每当 `Vars` 的内容修改时，渲染出的网页也会自动修改：
+ * `Vars` 是可以被监听的容器。所以，每当 `Vars` 的内容修改时，渲染出的网页也会自动修改：
 
 ``` scala
 @dom def render = {
   val logs = Vars("Input code:")
   val input = <input type="text"/>
   val submitHandler = { event: Event =>
+    event.preventDefault()
     logs.get += input.value
     logs.get += js.eval(input.value).toString
     input.value = ""
-    event.preventDefault()
   }
   <form onsubmit={ submitHandler }>
     { for { log <- logs } yield <div>{ log }</div> }
@@ -120,12 +120,12 @@ Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学
 ```
 
 以上代码实现了一个代码控制台，你可以在输入框中输入代码，按下回车键，就能看到代码执行结果。
-你可以在[Binding.scala的DEMO网站](https://thoughtworksinc.github.io/Binding.scala/#7)实际运行一下试试。
+你可以在[ScalaFiddle](https://scalafiddle.io/sf/07uEhnW/1)实际运行一下试试。
 
 ![](logs.png)
 
-`Vars.get` 类似 `Var.get`，用来容器的当前值，返回值是个 `scala.collection.mutable.Buffer`。
-所以你还可以对 `Var.get` 取得的当前值调用 `Buffer` 的 `+=` 等各种方法，直接进行修改容器的当前值。
+`Vars.get` 类似 `Var.get`，用来获取容器的当前值，返回值是个 `scala.collection.mutable.Buffer`。
+所以你还可以对 `Var.get` 取得的当前值调用 `Buffer` 的 `+=` 等各种方法，直接修改容器的当前值。
 当你修改这个 `Buffer` 时，会触发 Binding.scala 自动执行对应操作，把修改集映射到 `for` / `yield` 生成的页面上。
 
 比如，`logs.get += input.value` 添加了一个字符串，那么渲染出的网页上也会添加一行包含该字符串的 `<div>` ，而不需要修改网页上原有的其他部分。
