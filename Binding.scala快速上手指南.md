@@ -41,7 +41,7 @@ def render = {
 你可以在[ScalaFiddle](https://scalafiddle.io/sf/BbK9oJw/2)实际运行一下试试。
 
 Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学只要参考
-[From ES6 to Scala](https://www.scala-js.org/doc/sjs-for-js/es6-to-scala-part1.html) 就可以迁移到 Scala.js 了。
+[Scala.js for JavaScript developers](https://www.scala-js.org/doc/sjs-for-js/) 就可以迁移到 Scala.js 了。
 
 以上 Scala 代码创建了两个 HTML 模板，其中 `spinner` 是个数字选择组件，`render` 是页面的内容。Binding.scala 支持 Scala 代码和 HTML 模板混合编写，所以 `onclick={...}` 把一个 Scala 函数设置给了 HTML 属性 `onclick` 。
 
