@@ -12,7 +12,7 @@ The code that causes this error is that your `bind` expression must not be outsi
    ``` scala
    Constants(someCollection: _*).map(<div>_.bind</div>)
    ```
- * Provide a `scalaz.Traverse` type class for the collection ([Run this example on ScalaFiddle](https://scalafiddle.io/sf/EHdex4U/1))
+ * Provide a `scalaz.Traverse` type class for the collection ([Run this example on ScalaFiddle](https://scalafiddle.io/sf/EHdex4U/2))
    
    ``` scala
    @dom def renderList(data: List[Binding[String]]) = <ol>{
