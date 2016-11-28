@@ -12,11 +12,11 @@ The code that causes this error is that your `bind` expression must not be outsi
    ``` scala
    Constants(someCollection: _*).map(<div>_.bind</div>)
    ```
- * Provide a `scalaz.Traverse` type class for the collection
+ * Provide a `scalaz.Traverse` type class for the collection ([Run this example on ScalaFiddle](https://scalafiddle.io/sf/EHdex4U/1))
    
    ``` scala
-   import scalaz.std.list._
-   @dom renderList(data: List[String]) = <ol>{
+   @dom def renderList(data: List[String]) = <ol>{
+     import scalaz.std.list._ // Type classes for List
      for (s <- data) yield {
        <li>{s}</li>
      }
