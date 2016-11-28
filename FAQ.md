@@ -12,6 +12,16 @@ The code that causes this error is that your `bind` expression must not be outsi
    ``` scala
    Constants(someCollection: _*).map(<div>_.bind</div>)
    ```
+ * Provide a `scalaz.Traverse` type class for the collection
+   
+   ``` scala
+   import scalaz.std.list._
+   @dom renderList(data: List[String]) = <ol>{
+     for (s <- data) yield {
+       <li>{s}</li>
+     }
+   }</ol>
+   ```
 
 ### How do I create a Binding of HTML node with empty HTML content?
 Wrap an HTML comment: `Binding { <!-- Render nothing because ... --> }`.
