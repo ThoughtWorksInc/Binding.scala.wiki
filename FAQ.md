@@ -25,7 +25,7 @@ The code that causes this error is that your `bind` expression must not be outsi
 
 ### How do I create a Binding of HTML node with empty HTML content?
 Wrap an HTML comment:
-```
+``` scala
 @dom def maybeEmpty: Binding[Node] = {
   if (math.random > 0.5) {
     <div>non-empty content</div>
