@@ -5,12 +5,12 @@ The code that causes this error is that your `bind` expression must not be outsi
  * Wrapping the code in a `Binding { }` block, for example:
    
    ``` scala
-   someCollection.map(item => Binding { <div>item.bind</div> } )
+   someCollection.map(item => Binding { <div>{item.bind}</div> } )
    ```
  * Converting `someCollection` to a `BindingSeq`, for example:
    
    ``` scala
-   Constants(someCollection: _*).map(<div>_.bind</div>)
+   Constants(someCollection: _*).map { item => <div>{item.bind}</div> }
    ```
  * Provide a `scalaz.Traverse` type class for the collection ([Run this example on ScalaFiddle](https://scalafiddle.io/sf/EHdex4U/2))
    
