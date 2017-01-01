@@ -67,7 +67,7 @@ Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学
 
 编写完功能后，你需要在 `main` 中把 `render` 渲染出来。
 
-```
+``` scala
 @JsExport def main() = {
   dom.render(document.body, render)
 }
@@ -77,7 +77,7 @@ Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学
 
 最后在静态 HTML 中调用 `main()` 方法：
 
-```
+``` html
 <script type="text/javascript"> SampleMain().main() </script>
 ```
 
