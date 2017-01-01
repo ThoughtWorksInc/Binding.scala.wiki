@@ -24,7 +24,16 @@ The code that causes this error is that your `bind` expression must not be outsi
    ```
 
 ### How do I create a Binding of HTML node with empty HTML content?
-Wrap an HTML comment: `Binding { <!-- Render nothing because ... --> }`.
+Wrap an HTML comment:
+```
+@dom def maybeEmpty: Binding[Node] = {
+  if (math.random > 0.5) {
+    <div>non-empty content</div>
+  } else {
+    <!-- empty content -->
+  }
+}
+```
 
 ### My input html forms misses focus/empties when a `Var` changes
 
