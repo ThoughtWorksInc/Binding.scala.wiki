@@ -5,7 +5,7 @@ The code that causes this error is that your `bind` expression must not be outsi
  * Wrapping the code in a `Binding { }` block, for example:
    
    ``` scala
-   someCollection.map(item => Binding { <div>{item.bind}</div> } )
+   someCollection.map(item => Binding { renderItem(item.bind) } )
    ```
  * Converting `someCollection` to a `BindingSeq`, for example:
    
