@@ -1,7 +1,7 @@
 ### I get the error `each instructions must be inside a SDE block`, how can I fix this?
 
 The code that causes this error is that your `bind` expression must not be outside of the scope of the `@dom` macro. This can happen when creating a closure (for example `someCollection.map { item <div>{item.bind}</div> }`) and can be resolved by:
- * Factoring the code into its own `@dom` annotated method.
+ * Refactoring the code into its own `@dom` annotated method.
  * Wrapping the code in a `Binding { }` block, for example:
    
    ``` scala
