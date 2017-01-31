@@ -3,3 +3,5 @@
 * [JavaScript REPL](https://scalafiddle.io/sf/07uEhnW/1)
 * [Reusable HTML template](https://scalafiddle.io/sf/0QBEcLx/1)
 * [`@dom` annotation and `.bind` magic](https://scalafiddle.io/sf/cpPznB3/4)
+* [XHTML literals](https://scalafiddle.io/sf/Sc0RmDj/3)
+* [Remote data-binding](https://scalafiddle.io/sf/JGxViqE/1)
