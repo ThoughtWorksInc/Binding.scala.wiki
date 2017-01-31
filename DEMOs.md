@@ -5,3 +5,4 @@
 * [`@dom` annotation and `.bind` magic](https://scalafiddle.io/sf/cpPznB3/4)
 * [XHTML literals](https://scalafiddle.io/sf/Sc0RmDj/3)
 * [Remote data-binding](https://scalafiddle.io/sf/JGxViqE/1)
+* [Flowchart](https://scalafiddle.io/sf/y0ixoUP/0)
