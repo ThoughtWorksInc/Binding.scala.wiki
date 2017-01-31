@@ -1,0 +1,1 @@
+* [Spinner](https://scalafiddle.io/sf/CIyOBmH/1)
