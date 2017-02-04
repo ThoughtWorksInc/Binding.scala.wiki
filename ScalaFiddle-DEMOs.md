@@ -1,6 +1,6 @@
 * [Spinner](https://scalafiddle.io/sf/BbK9oJw/2)
 * [Repeater](https://scalafiddle.io/sf/Uf194o7/2)
-* [JavaScript REPL](https://scalafiddle.io/sf/07uEhnW/1)
+* [JavaScript REPL](https://scalafiddle.io/sf/07uEhnW/3)
 * [Reusable HTML template](https://scalafiddle.io/sf/0QBEcLx/1)
 * [`@dom` annotation and `.bind` magic](https://scalafiddle.io/sf/cpPznB3/4)
 * [XHTML literals](https://scalafiddle.io/sf/Sc0RmDj/3)
