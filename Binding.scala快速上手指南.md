@@ -105,22 +105,25 @@ Scala 代码的语法和 ECMAScript 6 很接近。有 JavaScript 经验的同学
 ``` scala
 @dom def render = {
   val logs = Vars("Input code:")
-  val input = <input type="text"/>
-  val submitHandler = { event: Event =>
-    event.preventDefault()
-    logs.get += input.value
-    logs.get += js.eval(input.value).toString
-    input.value = ""
+  val keyDownHandler = { event: KeyboardEvent =>
+    (event.currentTarget, event.keyCode) match {
+      case (input: html.Input, KeyCode.Enter) =>
+        event.preventDefault()
+        logs.get += input.value
+        logs.get += js.eval(input.value).toString
+        input.value = ""
+      case _ =>
+    }
   }
-  <form onsubmit={ submitHandler }>
+  <div>
     { for { log <- logs } yield <div>{ log }</div> }
-    { input }
-  </form>
+    <input type="text" onkeydown={ keyDownHandler }/>
+  </div>
 }
 ```
 
 以上代码实现了一个代码控制台，你可以在输入框中输入代码，按下回车键，就能看到代码执行结果。
-你可以在[ScalaFiddle](https://scalafiddle.io/sf/07uEhnW/1)实际运行一下试试。
+你可以在[ScalaFiddle](https://scalafiddle.io/sf/07uEhnW/3)实际运行一下试试。
 
 ![](logs.png)
 
