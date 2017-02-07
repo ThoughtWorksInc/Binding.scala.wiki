@@ -5,6 +5,6 @@
 * [`@dom` annotation and `.bind` magic](https://scalafiddle.io/sf/cpPznB3/4)
 * [XHTML literals](https://scalafiddle.io/sf/Sc0RmDj/3)
 * [Remote data-binding for a single end-point](https://scalafiddle.io/sf/JGxViqE/5)
-* [Remote data-binding for multiple end-points](https://scalafiddle.io/sf/TKPExZE/1)
+* [Remote data-binding for multiple end-points](https://scalafiddle.io/sf/TKPExZE/4)
 * [Flowchart](https://scalafiddle.io/sf/y0ixoUP/0)
 * [TodoMVC](https://scalafiddle.io/sf/dGkVqlV/9)
