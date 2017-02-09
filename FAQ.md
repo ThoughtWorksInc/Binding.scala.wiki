@@ -95,5 +95,11 @@ For complex web views, stack size is not enough. You need to increase it for the
 -J-Xss5m
 ```
 
+### Intellij complains that I should have `Binding[Node]` instead of `Elem`
 
+Intellij doesn't support macro annotation. To make it happy, bring the following implicit into the scope
+```scala
+implicit def makeIntellijHappy(x: scala.xml.Node): Binding[org.scalajs.dom.raw.Node] = ???
+```
 
+This code is never actually executed.
