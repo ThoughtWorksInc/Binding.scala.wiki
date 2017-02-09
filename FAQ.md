@@ -2,11 +2,6 @@
 
 The code that causes this error is that your `bind` expression must not be outside of the scope of the `@dom` macro. This can happen when creating a closure (for example `someCollection.map { item <div>{item.bind}</div> }`) and can be resolved by:
  * Refactoring the code into its own `@dom` annotated method.
- * Wrapping the code in a `Binding { }` block, for example:
-   
-   ``` scala
-   someCollection.map(item => Binding { renderItem(item.bind) } )
-   ```
  * Converting `someCollection` to a `BindingSeq`, for example:
    
    ``` scala
