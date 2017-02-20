@@ -98,3 +98,16 @@ implicit def makeIntellijHappy(x: scala.xml.Node): Binding[org.scalajs.dom.raw.N
 ```
 
 This code is never actually executed.
+
+### How do I declare embedded css?
+Use a `CDATA` section in the `syle` element.
+
+``` scala
+@dom def css = <style>
+  <![CDATA[
+    body {
+      background-color: lightblue;
+    }
+  ]]>
+</style>
+```
