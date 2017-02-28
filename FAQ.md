@@ -1,4 +1,4 @@
-### I get the error `each instructions must be inside a SDE block`, how can I fix this? [Moved to Stack Overflow](https://stackoverflow.com/questions/42498968/when-i-use-binding-scala-i-got-the-error-each-instructions-must-be-inside-a-sd/42498969#42498969)
+### I get the error `each instructions must be inside a SDE block`, how can I fix this? ([Moved to Stack Overflow](https://stackoverflow.com/questions/42498968/when-i-use-binding-scala-i-got-the-error-each-instructions-must-be-inside-a-sd/42498969#42498969))
 
 The code that causes this error is that your `bind` expression must not be outside of the scope of the `@dom` macro. This can happen when creating a closure (for example `someCollection.map { item => <div>{item.bind}</div> }`) and can be resolved by:
  * Refactoring the code in the closure into its own `@dom` annotated method.
