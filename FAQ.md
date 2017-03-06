@@ -90,7 +90,8 @@ For complex web views, stack size is not enough. You need to increase it for the
 -J-Xss5m
 ```
 
-### Intellij complains that I should have `Binding[Node]` instead of `Elem`
+### Intellij complains that I should have `Binding[Node]` instead of `Elem` ([Moved to Stack Overflow](https://stackoverflow.com/questions/42617401/how-to-suppress-intellij-idea-error-in-editor-when-using-binding-scala-macro-ann))
+
 
 Intellij doesn't support macro annotation. To make it happy, bring the following implicit into the scope
 ```scala
