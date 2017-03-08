@@ -18,7 +18,7 @@ The code that causes this error is that your `bind` expression must not be outsi
    }</ol>
    ```
 
-### How do I create a Binding of HTML node with empty HTML content? [Moved to StackOverflow](https://stackoverflow.com/questions/42660538/how-do-i-create-a-binding-of-html-node-conditionally/42660539)
+### How do I create a Binding of HTML node with empty HTML content? ([Moved to StackOverflow](https://stackoverflow.com/questions/42660538/how-do-i-create-a-binding-of-html-node-conditionally/42660539))
 Wrap an HTML comment:
 ``` scala
 @dom def maybeEmpty: Binding[Node] = {
