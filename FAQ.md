@@ -100,7 +100,7 @@ implicit def makeIntellijHappy(x: scala.xml.Node): Binding[org.scalajs.dom.raw.N
 
 This code is never actually executed.
 
-### How do I declare embedded css?
+### How do I declare embedded css? ([Moved to Stack Overflow](https://stackoverflow.com/questions/42909432/how-do-i-declare-embedded-css-with-binding-scala/42909433))
 Use a `CDATA` section in the `style` element.
 
 ``` scala
