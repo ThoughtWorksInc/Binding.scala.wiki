@@ -30,7 +30,7 @@ Wrap an HTML comment:
 }
 ```
 
-### My input html forms misses focus/empties when a `Var` changes
+### My input html forms misses focus/empties when a `Var` changes ([Moved to Stack Overflow](https://stackoverflow.com/questions/42908918/my-input-html-forms-misses-focus-empties-when-a-var-changes/42908919))
 
 Maybe you defined the `<input ...>` and `.bind` in the same `@dom` method and the `<input ...>` is after `.bind`. Try to refactor the `.bind` and `<input ...>` into separate `@dom` methods or let the `.bind` expression nested in another DOM.
 
