@@ -8,3 +8,4 @@
 * [Remote data-binding for multiple end-points](https://scalafiddle.io/sf/TKPExZE/4)
 * [Flowchart](https://scalafiddle.io/sf/y0ixoUP/0)
 * [TodoMVC](https://scalafiddle.io/sf/dGkVqlV/9)
+* [Simple Calculator](https://scalafiddle.io/sf/hbwbCOe/0)
