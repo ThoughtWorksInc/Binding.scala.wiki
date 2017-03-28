@@ -9,3 +9,4 @@
 * [Flowchart](https://scalafiddle.io/sf/y0ixoUP/0)
 * [TodoMVC](https://scalafiddle.io/sf/dGkVqlV/9)
 * [Simple Calculator](https://scalafiddle.io/sf/hbwbCOe/0)
+* [Loan Calculator](https://scalafiddle.io/sf/1RxSQj6/2)
