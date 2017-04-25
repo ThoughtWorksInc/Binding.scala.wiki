@@ -11,3 +11,4 @@
 * [Simple Calculator](https://scalafiddle.io/sf/hbwbCOe/0)
 * [Loan Calculator](https://scalafiddle.io/sf/1RxSQj6/2)
 * [Tree View](https://scalafiddle.io/sf/KEznYyM/2)
+* [Moveable and resizable HTML div element](https://scalafiddle.io/sf/obKiF28/8)
