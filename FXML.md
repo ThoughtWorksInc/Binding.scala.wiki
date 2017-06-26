@@ -4,6 +4,7 @@ You can create JavaFX GUI or any other JavaBeans, in FXML syntax, along with emb
 
     import javafx.application.Application
     import javafx.stage._
+    import javafx.scene._
     import javafx.scene.control._
     import com.thoughtworks.binding._
     
