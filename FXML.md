@@ -47,7 +47,7 @@ Unlike FXML dynamically loaded from `FXMLLoader`, Binding.scala compiles FXML in
 
 ### Arbitrary data-binding expression
 
-FXML loaded from `FXMLLoader` support very limited data-binding expressions via `${...}` syntax. On the other hand, Binding.scala supports arbitrary Scala code as data-binding expressions.
+FXMLs loaded from `FXMLLoader` support very limited data-binding expressions via `${...}` syntax. On the other hand, Binding.scala supports arbitrary Scala code as data-binding expressions.
 
     @fxml def vbox(buttonText: BindingSeq[String]) = {
       <VBox>
