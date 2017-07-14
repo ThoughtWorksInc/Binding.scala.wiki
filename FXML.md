@@ -94,7 +94,7 @@ Unlike `@dom`, `@fxml` itself does not create data-binding expressions, it merel
 
     @fxml val i: Int = 1 // No magic here, i is not bindable
     
-    // Compile error because n.bind is not inside a data-binding context
+    // Compilation error because n.bind is not inside a data-binding context
     // @fxml def plusI(n: Binding[Int]): Int = n.bind + i
     
     // Manually create a Binding block in order to use `.bind` syntax.
