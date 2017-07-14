@@ -74,7 +74,7 @@ You can even create repeated UI elements in a `for`/`yield` block, whereby `Butt
 
 ## What's different from `@dom`
 
-If you have use Binding.scala with Scala.js, you may already very familiar with `@dom`.
+If you have used Binding.scala with Scala.js, you may already very familiar with `@dom`.
 
 `@dom` creates a data-binding expressions with XHTML support. For example:
 
