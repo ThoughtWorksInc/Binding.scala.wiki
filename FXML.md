@@ -105,7 +105,7 @@ Unlike `@dom`, `@fxml` itself does not create data-binding expressions, it merel
       node
     }
 
-    @fxml val myButton: BindingSeq[Button] = {
+    @fxml val myButtons: BindingSeq[Button] = {
       val nodes: BindingSeq[Button] = <Button/><Button/>
       nodes
     }
