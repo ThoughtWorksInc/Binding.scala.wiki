@@ -29,7 +29,7 @@ Very simple!
 
 ### Statically type checking
 
-Unlike FXML dynamically loaded from `FXMLLoader`, Binding.scala compiles FXML into monadic expressions, which is statically type checked, which means you can get rid of implicit conversion between XML text and other types, and use Scala expression instead.
+Unlike FXML dynamically loaded from `FXMLLoader`, Binding.scala compiles FXML into monadic expressions, which is statically type checked, which means you can get rid of implicit conversion between XML text and other types, and use typed Scala expression instead.
 
     @fxml val gridPane = {
       <GridPane>
@@ -38,7 +38,7 @@ Unlike FXML dynamically loaded from `FXMLLoader`, Binding.scala compiles FXML in
           <!-- OK, as 2 is an Int -->
           <GridPane.rowIndex>{2}</GridPane.rowIndex>
           
-          <!-- Compile error because "not a number" is a string, not an Int -->
+          <!-- Compilation error because "not a number" is a string, not an Int -->
           <GridPane.columnIndex>not a number</GridPane.columnIndex>
     
         </Label>
