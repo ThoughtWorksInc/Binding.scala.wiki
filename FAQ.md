@@ -82,7 +82,7 @@ For example:
 }
 ```
 
-### I am getting Stack Overflow when compiling.
+### I am getting Stack Overflow when compiling. ([See Stack Overflow](https://stackoverflow.com/questions/34318705/stackoverflowerror-in-sbt-during-compile))
 
 For complex web views, stack size is not enough. You need to increase it for the compiler. For sbt you can do it adding a `.sbtopts` in the root of your project with the line:
 
