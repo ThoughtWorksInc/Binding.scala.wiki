@@ -98,7 +98,7 @@ Unlike `@dom`, `@fxml` itself does not create data-binding expressions, it merel
     // @fxml def plusI(n: Binding[Int]): Int = n.bind + i
     
     // Manually create a Binding block in order to use `.bind` syntax.
-    @fxml def plusI(n: Binding[Int]): Int = Binding { n.bind + i }
+    @fxml def plusI(n: Binding[Int]): Binding[Int] = Binding { n.bind + i }
 
     @fxml val myButton: Binding[Button] = {
       val node: Binding[Button] = <Button/>
