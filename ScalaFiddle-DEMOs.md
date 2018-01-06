@@ -1,4 +1,4 @@
-* [Spinner](https://scalafiddle.io/sf/BbK9oJw/2)
+* [Spinner](https://scalafiddle.io/sf/BbK9oJw/3)
 * [Repeater](https://scalafiddle.io/sf/Uf194o7/2)
 * [JavaScript REPL](https://scalafiddle.io/sf/07uEhnW/3)
 * [Reusable HTML template](https://scalafiddle.io/sf/0QBEcLx/1)
