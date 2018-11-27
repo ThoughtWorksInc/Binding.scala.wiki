@@ -12,4 +12,4 @@
 * [Loan Calculator](https://scalafiddle.io/sf/1RxSQj6/2)
 * [Tree View](https://scalafiddle.io/sf/KEznYyM/2)
 * [Moveable and resizable HTML div element](https://scalafiddle.io/sf/obKiF28/8)
-* [Immutable Store](https://scalafiddle.io/sf/o5fWdS3/3)
+* [Immutable Store](https://scalafiddle.io/sf/o5fWdS3/4)
