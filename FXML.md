@@ -76,7 +76,7 @@ You can even create repeated UI elements in a `for`/`yield` block, whereby `Butt
 
 If you have used Binding.scala with Scala.js, you may already very familiar with `@dom`.
 
-`@dom` creates a data-binding expressions with XHTML support. For example:
+`@dom` creates a data-binding expression with XHTML support. For example:
 
     @dom val i: Binding[Int] = 1
     @dom def plusI(n: Binding[Int]): Binding[Int] = n.bind + i.bind
