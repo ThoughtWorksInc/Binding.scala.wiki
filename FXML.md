@@ -90,7 +90,7 @@ If you have used Binding.scala with Scala.js, you may already very familiar with
       val nodes: BindingSeq[HTMLDivElement] = <div></div><div></div>
     }
 
-Unlike `@dom`, `@fxml` itself does not create a root data-binding expression for the annotated method, it merely convert FXML literals into `Binding` or `BindingSeq`.
+Unlike `@dom`, `@fxml` itself does not create a root data-binding expression for the annotated method, it merely converts FXML literals into `Binding` or `BindingSeq`.
 
     @fxml val i: Int = 1 // No magic here, i is not bindable
     
