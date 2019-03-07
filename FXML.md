@@ -29,7 +29,7 @@ Very simple!
 
 ### Statically type checking
 
-Unlike FXML dynamically loaded from `FXMLLoader`, Binding.scala compiles FXML into monadic expressions, which is statically type checked, which means you can get rid of implicit conversion between XML text and other types, and use typed Scala expression instead.
+Unlike FXML dynamically loaded from `FXMLLoader`, Binding.scala compiles FXML into monadic expressions, which are statically type checked. Therefore, you can get rid of implicit conversion between XML text and other types, and use typed Scala expression instead.
 
     @fxml val gridPane = {
       <GridPane>
@@ -63,7 +63,7 @@ You can even create repeated UI elements in a `for`/`yield` block, whereby `Butt
 
 ### FXML for non-JavaFX classes
 
-`@fxml` support any JavaBean on both JVM and Scala.js. For example you can create custom JavaBeans in Scala.js:
+`@fxml` supports any JavaBean on both JVM and Scala.js. For example you can create custom JavaBeans in Scala.js:
 
     @fxml val date = {
       <?import scala.scalajs.js.Date?>
