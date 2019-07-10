@@ -13,3 +13,4 @@
 * [Tree View](https://scalafiddle.io/sf/KEznYyM/2)
 * [Moveable and resizable HTML div element](https://scalafiddle.io/sf/obKiF28/8)
 * [Immutable Store](https://scalafiddle.io/sf/o5fWdS3/4)
+* [Calendar](https://scalafiddle.io/sf/28Tbods/3)
